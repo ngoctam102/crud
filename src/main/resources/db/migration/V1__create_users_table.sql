@@ -1,0 +1,6 @@
+CREATE TABLE users (
+    id CHAR(50) NOT NULL PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    email VARCHAR(50) NOT NULL UNIQUE,
+    pass_word VARCHAR(255) NOT NULL
+);
